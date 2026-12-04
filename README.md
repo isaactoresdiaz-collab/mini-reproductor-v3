@@ -8,15 +8,16 @@ Aplicación de consola para administrar una biblioteca musical, listas de reprod
 
 ## Ejecución
 
-Desde la carpeta del proyecto:
+Desde la raíz del repositorio:
 
 ```powershell
+cd mini_reproductor
 python main.py
 ```
 
-La aplicación usa la base de datos SQLite incluida en `base_de_datos/canciones.db`. Para regenerarla con los datos de ejemplo:
+La aplicación usa la base de datos SQLite incluida en `mini_reproductor/base_de_datos/canciones.db`. Para regenerarla con los datos de ejemplo:
 
 ```powershell
-cd base_de_datos
+cd mini_reproductor/base_de_datos
 python crear_bd.py
 ```
